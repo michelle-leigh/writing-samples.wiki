@@ -90,7 +90,7 @@ Prerequisite: Your PlayStation 5 must be on, you must be signed in to your PlayS
 ###### Figure 7: PS5 Store product page
 ![A screenshot of a PS5 Store product page with a red box around the purchase price, which is also the Purchase button](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseProductPage.jpg)
 
-- If there are multiple editions of the game, the ![Choose an Edition](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseSelectEdition.jpg target"_blank") page will be displayed. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired edition, then press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to continue.
+- If there are multiple editions of the game, the [Choose an Edition](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseSelectEdition.jpg target"_blank") page will be displayed. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired edition, then press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to continue.
 
 6. From the Cart page, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to confirm the purchase. A confirmation notification will be displayed in the upper-right corner of the screen.
 
