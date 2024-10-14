@@ -20,31 +20,31 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile.
 
 ###### Figure 1: PlayStation home screen with PlayStation Store highlighted
-![](https://github.com/michelle-leigh/writing-samples/blob/main/PS5Home.jpg)
+![A screenshot of the PlayStation home screen with a red box around the PlayStation Store tile](https://github.com/michelle-leigh/writing-samples/blob/main/PS5Home.jpg)
 
 2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store.
 
 3. From the Store home page, press ![PS5 Controller Triangle Button](https://github.com/michelle-leigh/writing-samples/blob/main/Triangle.png) to move to the Utilities options. The Search tile will be highlighted.
 
 ###### Figure 2: PS5 Store home page
-![](https://github.com/michelle-leigh/writing-samples/blob/main/StoreHomeSearch.jpg)
+![A screenshot of the PS5 Store home page with a red box around the magnifying glass icon in the upper-right corner of the image](https://github.com/michelle-leigh/writing-samples/blob/main/StoreHomeSearch.jpg)
 
 4. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the Search page.
 
 ###### Figure 3: PS5 Store Search page
-![](https://github.com/michelle-leigh/writing-samples/blob/main/StoreSearch.jpg)
+![A screenshot of the PS5 Store Search page](https://github.com/michelle-leigh/writing-samples/blob/main/StoreSearch.jpg)
 
 5. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to activate the on-screen keyboard.
 
 6. Enter the product name. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate the keyboard and ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to select a character. As you type, the Store page will begin displaying matching results.
 
 ###### Figure 4: PS5 Store search with partial results
-![](https://github.com/michelle-leigh/writing-samples/blob/main/SearchKeyboard.jpg)
+![A screenshot of a search in progress on the PS5 Store, with partial results displayed](https://github.com/michelle-leigh/writing-samples/blob/main/SearchKeyboard.jpg)
 
 7. Press ![PS5 Controller R2 Button](https://github.com/michelle-leigh/writing-samples/blob/main/R2.png) to complete the search and close the keyboard.
 
 ###### Figure 5: PS5 Store search results
-![](https://github.com/michelle-leigh/writing-samples/blob/main/SearchResults.jpg)
+![A screenshot of search results from a PS5 Store search](https://github.com/michelle-leigh/writing-samples/blob/main/SearchResults.jpg)
 
 8. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired product.
 
@@ -68,7 +68,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 6. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to add the game to wishlist. A confirmation notification will be displayed in the upper-right corner of the screen.
 
 ###### Figure 6: Wishlist confirmation
-![](https://github.com/michelle-leigh/writing-samples/blob/main/WishlistConfirmation.jpg)
+![A screenshot of a PS5 Store product page with a red box around the Wishlist button and a red arrow pointing to the Wishlist confirmation notification in the upper-right corner of the image](https://github.com/michelle-leigh/writing-samples/blob/main/WishlistConfirmation.jpg)
 
 > Note: Only full games can be added to wishlist. DLC cannot be added to wishlist.
 
@@ -87,15 +87,15 @@ Prerequisite: Your PlayStation 5 must be on, you must be signed in to your PlayS
 
 5. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png).
 
-###### Figure 7: PS5 Store Product page
-![](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseProductPage.jpg)
+###### Figure 7: PS5 Store product page
+![A screenshot of a PS5 Store product page with a red box around the purchase price, which is also the Purchase button](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseProductPage.jpg)
 
-- If there are multiple editions of the game, the <a href="https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseSelectEdition.jpg" target="_blank">Choose an Edition</a> page will be displayed. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired edition, then press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to continue.
+- If there are multiple editions of the game, the ![Choose an Edition](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseSelectEdition.jpg target"_blank") page will be displayed. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired edition, then press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to continue.
 
 6. From the Cart page, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to confirm the purchase. A confirmation notification will be displayed in the upper-right corner of the screen.
 
 ###### Figure 8: PS5 Store Cart page
-![](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseButton.jpg)
+![A screenshot of the PS5 Store Cart with one game and a red box around the Confirm Purchase button](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseButton.jpg)
 
 [back to top](#table-of-contents)
 
@@ -117,7 +117,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 7. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the Redemption page.
 
 ###### Figure 9: PS5 Store More menu options
-![](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemCodeMenu.jpg)
+![A screenshot of the PS5 Store with the More menu expanded, with a red box around the three dots to open the More menu and an arrow pointing to the Redeem Code menu option](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemCodeMenu.jpg)
 
 8. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to activate the on-screen keyboard.
 
@@ -126,19 +126,19 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 > Note: The voucher code will always consist of letters and numbers. Valid voucher codes do not contain special characters.
 
 ###### Figure 10: Redeem Codes page with 12-character code entered
-![](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemKeyboard.jpg)
+![A screenshot of the Redeem Codes page with the keyboard active; a 12-character code has been entered but is blurred out](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemKeyboard.jpg)
 
 10. Press ![PS5 Controller R2 Button](https://github.com/michelle-leigh/writing-samples/blob/main/R2.png) to complete the entry.
 
 11. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the Redeem button.
 
 ###### Figure 11: Redeem Codes page with Redeem button highlighted
-![](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemButton.jpg)
+![A screenshot of the Redeem Codes page, with the 12-character code entered and blurred out, and a red box around the Redeem button](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemButton.jpg)
 
 12. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to redeem the voucher code. A confirmation page will be displayed, indicating all downloadable items included in your voucher.
 
 ###### Figure 12: Redeem Codes page showing all items redeemed
-![](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemedContents.jpg)
+![A screenshot of the Redeem Codes page showing all items redeemed in the voucher](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemedContents.jpg)
 
 [back to top](#table-of-contents)
 
@@ -148,7 +148,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the Game Library tile. 
 
 ###### Figure 13: PlayStation home screen with Game Library highlighted
-![](https://github.com/michelle-leigh/writing-samples/blob/main/GameLibrary.jpg)
+![A screenshot of the PlayStation home screen with a red box around the Game Library tile](https://github.com/michelle-leigh/writing-samples/blob/main/GameLibrary.jpg)
 
 2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open your library.
 
@@ -157,14 +157,14 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 4. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open your collection of games.
 
 ###### Figure 14: Your Collection in the PlayStation Game Library
-![](https://github.com/michelle-leigh/writing-samples/blob/main/YourCollection.jpg)
+![A screenshot of the Your Collection tab in the PlayStation Game Library](https://github.com/michelle-leigh/writing-samples/blob/main/YourCollection.jpg)
 
 5. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the game to be installed.
 
 6. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the product page. The Download button will be highlighted.
 
-###### Figure 14: Product page for a game in Your Collection
-![](https://github.com/michelle-leigh/writing-samples/blob/main/ProductPageDownload.jpg)
+###### Figure 14: Product page for a game in the Your Collection tab
+![A screenshot of a product page from a game in the Your Collection tab with a red box around the Download button](https://github.com/michelle-leigh/writing-samples/blob/main/ProductPageDownload.jpg)
 
 7. Depending on the game, perform one of the following:
 
@@ -173,7 +173,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 - If the game has multiple versions, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the version selection page. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to highlight the desired version. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the product page. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to begin the download.
 
 ###### Figure 15: Version selection page
-![](https://github.com/michelle-leigh/writing-samples/blob/main/VersionSelection.jpg)
+![A screenshot of a product page with multiple versions available to download](https://github.com/michelle-leigh/writing-samples/blob/main/VersionSelection.jpg)
 
 8. The download will begin, and a confirmation notification will displayed in the upper-right corner of the screen. The game automatically installs after the download is complete.
 
