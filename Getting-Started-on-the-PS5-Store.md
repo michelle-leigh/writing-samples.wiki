@@ -19,7 +19,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 
 1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile.
 
-###### Figure 1: PlayStation home screen
+###### Figure 1: PlayStation home screen with PlayStation Store highlighted
 ![](https://github.com/michelle-leigh/writing-samples/blob/main/PS5Home.jpg)
 
 2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store.
@@ -139,5 +139,42 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 
 ###### Figure 12: Redeem Codes page showing all items redeemed
 ![](https://github.com/michelle-leigh/writing-samples/blob/main/VoucherRedeemedContents.jpg)
+
+[back to top](#table-of-contents)
+
+# Installing a game from your library
+Prerequisite: Your PlayStation 5 must be on and you must be signed in to your PlayStation Network account.
+
+1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the Game Library tile. 
+
+###### Figure 13: PlayStation home screen with Game Library highlighted
+![](https://github.com/michelle-leigh/writing-samples/blob/main/GameLibrary.jpg)
+
+2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open your library.
+
+3. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to Your Collection.
+
+4. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open your collection of games.
+
+###### Figure 14: Your Collection in the PlayStation Game Library
+![](https://github.com/michelle-leigh/writing-samples/blob/main/YourCollection.jpg)
+
+5. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the game to be installed.
+
+6. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the product page. The Download button will be highlighted.
+
+###### Figure 14: Product page for a game in Your Collection
+![](https://github.com/michelle-leigh/writing-samples/blob/main/ProductPageDownload.jpg)
+
+7. Depending on the game, perform one of the following:
+
+- If the game has one version and no add-on content, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to begin the download.
+
+- If the game has multiple versions, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the version selection page. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to highlight the desired version. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the product page. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to begin the download.
+
+###### Figure 15: Version selection page
+![](https://github.com/michelle-leigh/writing-samples/blob/main/VersionSelection.jpg)
+
+8. The download will begin, and a confirmation notification will displayed in the upper-right corner of the screen. The game automatically installs after the download is complete.
 
 [back to top](#table-of-contents)
