@@ -1,6 +1,6 @@
 > *Disclaimer: This is sample software documentation on GitHub Wiki for Michelle Leigh's technical writing portfolio. Michelle Leigh is not affiliated with PlayStation.*
 
-This guide covers how to start using the PS5 Store on a PlayStation console.
+This guide covers how to start using the PS5 Store on a PlayStation 5 console.
 
 # Table of Contents
 1. [What's the PS5 Store?](#What's-the-PS5-Store?)
@@ -19,14 +19,14 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 
 1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile.
 
-###### Figure 1: PlayStation home screen with PlayStation Store highlighted
+###### Figure 1: PlayStation home screen with PlayStation Store tile highlighted
 ![A screenshot of the PlayStation home screen with a red box around the PlayStation Store tile](https://github.com/michelle-leigh/writing-samples/blob/main/PS5Home.jpg)
 
 2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store.
 
 3. From the Store home page, press ![PS5 Controller Triangle Button](https://github.com/michelle-leigh/writing-samples/blob/main/Triangle.png) to move to the Utilities options. The Search tile will be highlighted.
 
-###### Figure 2: PS5 Store home page
+###### Figure 2: PS5 Store home page with Search icon highlighted
 ![A screenshot of the PS5 Store home page with a red box around the magnifying glass icon in the upper-right corner of the image](https://github.com/michelle-leigh/writing-samples/blob/main/StoreHomeSearch.jpg)
 
 4. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the Search page.
@@ -67,7 +67,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 
 6. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to add the game to wishlist. A confirmation notification will be displayed in the upper-right corner of the screen.
 
-###### Figure 6: Wishlist confirmation
+###### Figure 6: PS5 Product page with wishlist confirmation
 ![A screenshot of a PS5 Store product page with a red box around the Wishlist button and a red arrow pointing to the Wishlist confirmation notification in the upper-right corner of the image](https://github.com/michelle-leigh/writing-samples/blob/main/WishlistConfirmation.jpg)
 
 > Note: Only full games can be added to wishlist. DLC cannot be added to wishlist.
@@ -87,17 +87,17 @@ Prerequisite: Your PlayStation 5 must be on, you must be signed in to your PlayS
 
 5. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png).
 
-###### Figure 7: PS5 Store product page
+###### Figure 7: PS5 Store product page with Purchase button highlighted
 ![A screenshot of a PS5 Store product page with a red box around the purchase price, which is also the Purchase button](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseProductPage.jpg)
 
 - If there are multiple editions of the game, the Choose an Edition page will be displayed. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the desired edition, then press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to continue.
 
-###### Figure 8: Choose an Edition page
+###### Figure 8: Choose an Edition page with two game edition options
 ![A screenshot of the Choose an Edition page with two game editions available](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseSelectEdition.jpg)
 
 6. From the Cart page, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to confirm the purchase. A confirmation notification will be displayed in the upper-right corner of the screen.
 
-###### Figure 9: PS5 Store Cart page
+###### Figure 9: PS5 Store Cart page with Confirm Purchase button highlighted
 ![A screenshot of the PS5 Store Cart with one game and a red box around the Confirm Purchase button](https://github.com/michelle-leigh/writing-samples/blob/main/PurchaseButton.jpg)
 
 [back to top](#table-of-contents)
@@ -175,7 +175,7 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 
 - If the game has multiple versions, press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the version selection page. Use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to highlight the desired version. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the product page. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to begin the download.
 
-###### Figure 17: Version selection page
+###### Figure 17: Version selection on a product page
 ![A screenshot of a product page with multiple versions available to download](https://github.com/michelle-leigh/writing-samples/blob/main/VersionSelection.jpg)
 
 8. The download will begin, and a confirmation notification will displayed in the upper-right corner of the screen. The game automatically installs after the download is complete.
