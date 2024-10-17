@@ -18,7 +18,7 @@ The calculator app is a phone application that performs basic math functions. Yo
 
 # How to sum up numbers
 
-> **Note:** *In this exercise, my grandmother has ordered a cup of coffee for $1 and a sandwich for $2. She needs the sum total of her order.*
+> **Note:** *In this exercise, my grandmother has ordered a cup of coffee for $1 and a sandwich for $2. She needs the total sum of her order.*
 
 Prerequisite: The calculator app must be open.
 
