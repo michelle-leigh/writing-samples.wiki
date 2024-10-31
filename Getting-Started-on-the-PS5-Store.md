@@ -55,9 +55,9 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 # Adding a game to wishlist
 Prerequisite: Your PlayStation 5 must be on and you must be signed in to your PlayStation Network account.
 
-1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen).)
+1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen-with-PlayStation-Store-tile-highlighted).)
 
-2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page).)
+2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page-with-Search-icon-highlighted).)
 
 3. Scroll to or search for the desired game.
 
@@ -77,9 +77,9 @@ Prerequisite: Your PlayStation 5 must be on and you must be signed in to your Pl
 # Purchasing a game
 Prerequisite: Your PlayStation 5 must be on, you must be signed in to your PlayStation Network account, and you must have a payment method added to your account.
 
-1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen).)
+1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen-with-PlayStation-Store-tile-highlighted).)
 
-2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page).)
+2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page-with-Search-icon-highlighted).)
 
 3. Scroll to or search for the desired game.
 
@@ -105,9 +105,9 @@ Prerequisite: Your PlayStation 5 must be on, you must be signed in to your PlayS
 # Redeeming a voucher code
 Prerequisite: Your PlayStation 5 must be on and you must be signed in to your PlayStation Network account.
 
-1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen).)
+1. From the home screen, use ![PS5 Controller D-Pad](https://github.com/michelle-leigh/writing-samples/blob/main/DPad.png) to navigate to the PlayStation Store tile. (See [Figure 1](#figure-1-PlayStation-home-screen-with-PlayStation-Store-tile-highlighted).)
 
-2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page).)
+2. Press ![PS5 Controller X Button](https://github.com/michelle-leigh/writing-samples/blob/main/X.png) to open the PlayStation Store. (See [Figure 2](#figure-2-PS5-Store-home-page-with-Search-icon-highlighted).)
 
 3. From the Store home page, press ![PS5 Controller Triangle Button](https://github.com/michelle-leigh/writing-samples/blob/main/Triangle.png) to move to the Utilities options.
 
