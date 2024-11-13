@@ -3,7 +3,7 @@
 This guide covers how to start using the PS5 Store on a PlayStation 5 console.
 
 ## Table of Contents
-1. [What's the PS5 Store?](#What's-the-PS5-Store?)
+1. [What's the PS5 Store?](#Whats-the-PS5-Store)
 2. [Searching for a game](#Searching-for-a-game)
 3. [Adding a game to wishlist](#Adding-a-game-to-wishlist)
 4. [Purchasing a game](#Purchasing-a-game)
