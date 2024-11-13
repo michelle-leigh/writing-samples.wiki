@@ -1,8 +1,8 @@
-# Michelle Leigh's Writing Samples
+## Michelle Leigh's Writing Samples
 
 This page contains links to writing samples, primarily game rules and paytables.
 
-## Game Rules and Paytables
+### Game Rules and Paytables
 
 > *Links go to Vegas Slots Online, where demo versions of slot games are hosted. Links open in the same tab.*
 
