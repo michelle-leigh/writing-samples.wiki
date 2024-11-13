@@ -2,12 +2,12 @@
 
 This guide covers what the calculator app is and how to sum up numbers.
 
-# Table of Contents
+## Table of Contents
 
 1. [What is the calculator app?](#What-is-the-calculator-app)
 2. [How to sum up numbers](#How-to-sum-up-numbers)
 
-# What is the calculator app?
+## What is the calculator app?
 
 The calculator app is a phone application that performs basic math functions. You can add, subtract, multiply, and divide numbers.
 
@@ -16,7 +16,7 @@ The calculator app is a phone application that performs basic math functions. Yo
 ###### Figure 1: Calculator app
 ![A screenshot of the Android calculator app](https://github.com/michelle-leigh/writing-samples/blob/main/1-Blank.png)
 
-# How to sum up numbers
+## How to sum up numbers
 
 > **Note:** *In this exercise, my grandmother has ordered a cup of coffee for $1 and a sandwich for $2. She needs the total sum of her order.*
 
