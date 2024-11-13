@@ -4,7 +4,7 @@ This guide covers what the calculator app is and how to sum up numbers.
 
 # Table of Contents
 
-1. [What is the calculator app?](#What-is-the-calculator-app?)
+1. [What is the calculator app?](#What-is-the-calculator-app)
 2. [How to sum up numbers](#How-to-sum-up-numbers)
 
 # What is the calculator app?
